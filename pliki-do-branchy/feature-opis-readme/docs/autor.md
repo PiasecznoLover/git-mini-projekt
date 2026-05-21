@@ -1,8 +1,8 @@
 # Autor projektu
 
-Imię i nazwisko: ........................................
-Klasa / grupa: ..........................................
-Data wykonania: .........................................
+Imię i nazwisko: Mateusz K
+Klasa / grupa: 4TP
+Data wykonania: Dzień utworzenia tego commit i wg repo.
 
 ## Mój opis pracy
 
