@@ -1,4 +1,10 @@
 /* Dopisz do pliku style.css na branchu feature/interfejs-zadania. */
+/* Ale o jakie style??? */
+
+body {
+  background-color: pink;
+}
+
 .highlight {
   border-left: 6px solid #1f4e79;
 }
