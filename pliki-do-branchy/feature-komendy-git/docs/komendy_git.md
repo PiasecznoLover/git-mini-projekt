@@ -10,3 +10,5 @@
 | `git merge nazwa` | scala zmiany z brancha |
 | `git remote -v` | pokazuje zdalne repozytoria |
 | `git push` | wysyła commity do GitHub |
+
+> To już jest w projekcie!
