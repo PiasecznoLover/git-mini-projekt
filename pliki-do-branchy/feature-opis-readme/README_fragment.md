@@ -2,6 +2,10 @@
 
 Uzupełnij tę sekcję własnymi słowami i wklej ją do głównego pliku `README.md`.
 
+### Cel projektu
+
+Dostałem zadanie domowe do zrobienia, tyle.
+
 ### Czego dotyczy projekt?
 
 Projekt dotyczy ćwiczenia historii zmian, pracy na branchach i publikacji repozytorium na GitHub.
